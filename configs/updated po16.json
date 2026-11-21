@@ -1,0 +1,319 @@
+{
+  "id": "6f2e3748-989b-452b-825f-c68fc341ef0f",
+  "modifiedAt": "2026-11-21T18:49:26.063746+00:00",
+  "name": "updated po16",
+  "description": "PO16 banked CC controls; channel-3 values forwarded to VSN1 Plaits monitor.",
+  "type": "PO16",
+  "version": {
+    "major": "1",
+    "minor": "7",
+    "patch": "7"
+  },
+  "configType": "profile",
+  "configs": [
+    {
+      "controlElementNumber": 0,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] --[[Potmeter Init]]"
+        },
+        {
+          "event": 1,
+          "config": "--[[@cb]] PO16.change(self)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] PO16.pickup_tick()"
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 1,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] --[[Potmeter Init]]"
+        },
+        {
+          "event": 1,
+          "config": "--[[@cb]] PO16.change(self)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] "
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 2,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] --[[Potmeter Init]]"
+        },
+        {
+          "event": 1,
+          "config": "--[[@cb]] PO16.change(self)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] "
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 3,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] --[[Potmeter Init]]"
+        },
+        {
+          "event": 1,
+          "config": "--[[@cb]] PO16.change(self)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] "
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 4,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] --[[Potmeter Init]]"
+        },
+        {
+          "event": 1,
+          "config": "--[[@cb]] PO16.change(self)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] "
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 5,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] --[[Potmeter Init]]"
+        },
+        {
+          "event": 1,
+          "config": "--[[@cb]] PO16.change(self)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] "
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 6,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] --[[Potmeter Init]]"
+        },
+        {
+          "event": 1,
+          "config": "--[[@cb]] PO16.change(self)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] "
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 7,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] --[[Potmeter Init]]"
+        },
+        {
+          "event": 1,
+          "config": "--[[@cb]] PO16.change(self)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] "
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 8,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] --[[Potmeter Init]]"
+        },
+        {
+          "event": 1,
+          "config": "--[[@cb]] PO16.change(self)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] "
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 9,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] --[[Potmeter Init]]"
+        },
+        {
+          "event": 1,
+          "config": "--[[@cb]] PO16.change(self)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] "
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 10,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] --[[Potmeter Init]]"
+        },
+        {
+          "event": 1,
+          "config": "--[[@cb]] PO16.change(self)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] "
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 11,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] --[[Potmeter Init]]"
+        },
+        {
+          "event": 1,
+          "config": "--[[@cb]] PO16.change(self)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] "
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 12,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] --[[Potmeter Init]]"
+        },
+        {
+          "event": 1,
+          "config": "--[[@cb]] PO16.change(self)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] "
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 13,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] --[[Potmeter Init]]"
+        },
+        {
+          "event": 1,
+          "config": "--[[@cb]] PO16.change(self)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] "
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 14,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] --[[Potmeter Init]]"
+        },
+        {
+          "event": 1,
+          "config": "--[[@cb]] PO16.change(self)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] "
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 15,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] --[[Potmeter Init]]"
+        },
+        {
+          "event": 1,
+          "config": "--[[@cb]] PO16.change(self)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] "
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 255,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] local p=string.format(\"/%02X/po16\",gpc()) package.loaded[p]=nil PO16=require(p) PO16.init(self)"
+        },
+        {
+          "event": 4,
+          "config": "--[[@cb]] PO16.bank()"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] PO16.tick()"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "name": "po16.lua",
+      "content": "-- PO16 controller. Loaded once by the page's System Setup event.\n-- MIDI channels are zero-based at the gms boundary.\nlocal M = {}\nlocal pickup\nlocal normal_cc = {7, 1, 2, 10}\nlocal shifted_cc = {71, 72, 73, 74}\nlocal palette = {\n    {255, 0, 0}, {255, 128, 0}, {255, 255, 0}, {0, 255, 0},\n    {0, 255, 255}, {0, 0, 255}, {128, 0, 255}, {128, 128, 255}\n}\nlocal animation = {}\nlocal system_timer = 16\nlocal idle_ms = 600000\n\nlocal function notify_neighbors(code)\n    gis(nil,nil,\"if PFB4_1 or PFB4_2 then \"..code..\" end\")\nend\n\nfunction M.colors()\n    for index = 0, 15 do\n        local color = palette[index % 4 + Bank + 1]\n        glc(index, 1, color[1], color[2], color[3])\n    end\nend\n\nfunction M.activity()\n    if p_s then\n        p_s = false\n        gtp(system_timer)\n        animation = {}\n        for index = 0, 15 do\n            glpfs(index, 1, 0, 0, 0)\n        end\n    end\n    for index = 0, 15 do\n        local value = ele[index].saved_value\n        if value ~= nil then glp(index, 1, value) end\n    end\n    M.colors()\n    gtt(system_timer, idle_ms)\n    if pickup then pickup.poll() end\nend\n\nfunction M.init(self)\n    -- Keep these globals: the existing PBF4 profiles address them directly.\n    Bank = Bank or 0\n    P16_shift = P16_shift or {false, false, false, false, false, false, false, false}\n    Ch2_alt = Ch2_alt or false\n    p_s = false\n    animation = {}\n    midi_auto_ch = function(self) return self:ind() % 4 + Bank end\n    s_c = M.colors\n    r_s = M.activity\n    grid_wake_local = M.activity\n    grid_saver_start = function() p_s = false M.tick() end\n    local path = string.format(\"/%02X/pickup\", gpc())\n    package.loaded[path] = nil\n    pickup = require(path).new({count = 16, route = function(index) return M.route(index) end,\n        send = function(ch, cc, value) M.send_cc(ch, cc, value) end, wake = M.activity})\n    pickup.start(self)\n    M.colors()\n    gtt(system_timer, idle_ms)\nend\n\nlocal function route(index)\n    local row = math.floor(index / 4) + 1\n    local column = index % 4\n    local channel = column + Bank + 1\n    local shifted = P16_shift[channel]\n    local cc = shifted and shifted_cc[row] or normal_cc[row]\n    -- Preserve the original alternate behavior in BOTH banks (channels 2 and 6).\n    if column == 1 and Ch2_alt then\n        cc = (shifted and 84 or 80) + row\n    end\n    return channel - 1, cc\nend\n\nlocal function send_cc(channel, cc, value)\n    gms(channel, 176, cc, value)\n    if channel == 2 or channel == 3 then\n        gis(nil, nil, \"if VSN1 and VSN1.cc then VSN1.cc(\" .. channel .. \",\" .. cc .. \",\" .. value .. \") end\")\n    end\nend\n\nM.route = route\nM.send_cc = send_cc\n\nfunction M.change(self)\n    self:pmo(7) self:pmi(0) self:pma(127)\n    pickup.move(self:ind(), self:pva())\n    pickup.touch()\n    pickup.poll()\nend\n\nfunction M.pickup_tick() pickup.tick() end\n\nfunction M.bank()\n    pickup.touch()\n    Bank = Bank == 0 and 4 or 0\n    M.colors()\n    pickup.poll()\nend\n\nfunction M.tick()\n    if not p_s then\n        p_s = true\n        animation = {}\n        -- Existing PBF4 exports define s_p, not start_pulse.\n        notify_neighbors(\"if s_p then s_p() end\")\n        for index = 0, 15 do glpfs(index, 1, 0, 0, 0) end\n    end\n    for index = 0, 15 do\n        local light = animation[index]\n        if not light then\n            light = {on = false, ticks = math.random(8, 25), color = math.random(1, 8), burst = 0}\n            animation[index] = light\n        end\n        light.ticks = light.ticks - 1\n        if light.ticks <= 0 then\n            light.on = not light.on\n            if light.on then\n                light.ticks = math.random(5, 14)\n                light.burst = math.random(1, 6) == 1 and math.random(4, 8) or 0\n            else\n                light.ticks = math.random(15, 35)\n                light.color = math.random(1, 8)\n                light.burst = 0\n            end\n        end\n        local visible = light.on\n        if visible and light.burst > 0 then\n            light.burst = light.burst - 1\n            visible = light.burst % 2 ~= 0\n        end\n        local color = visible and palette[light.color] or {0, 0, 0}\n        glc(index, 1, color[1], color[2], color[3])\n        glp(index, 1, visible and 127 or 0)\n    end\n    gtt(system_timer, 100)\nend\n\nreturn M\n"
+    },
+    {
+      "name": "pickup.lua",
+      "content": "-- MIDI CC feedback and soft takeover for physical pots/faders.\n-- Cache is shared across bank/shift/mode changes in this module Lua VM.\n-- No feedback is echoed.\nlocal M = {}\nfunction M.new(config)\n    GRID_CC_VALUES = GRID_CC_VALUES or {}\n    GRID_PHYSICAL_VALUES = GRID_PHYSICAL_VALUES or {}\n    local values, physical = GRID_CC_VALUES, GRID_PHYSICAL_VALUES\n    local bindings = {}\n    local wake_cooldown = 0\n    local P = {}\n    local function key(channel, cc) return channel * 128 + cc end\n    local function bind(index)\n        local channel, cc = config.route(index)\n        if channel == nil then bindings[index] = nil return nil end\n        local id = key(channel, cc)\n        local binding = bindings[index]\n        if not binding or binding.key ~= id then\n            binding = {key = id, channel = channel, cc = cc, caught = false, previous = physical[index]}\n            bindings[index] = binding\n        end\n        return binding\n    end\n    local function led(index, binding)\n        local value = values[binding.key]\n        if value ~= nil then\n            ele[index].saved_value = value\n            if not p_s then glp(index, 1, value) end\n        elseif not p_s then\n            -- An unobserved destination has no trustworthy feedback value.\n            glp(index, 1, 0)\n            ele[index].saved_value = nil\n        end\n    end\n    function P.poll()\n        for index = 0, config.count - 1 do\n            local binding = bind(index)\n            if binding then led(index, binding) end\n        end\n    end\n    function P.move(index, value)\n        local binding = bind(index)\n        if not binding then return false end\n        value = math.max(0, math.min(127, math.floor(value)))\n        local target = values[binding.key]\n        local previous = binding.previous\n        physical[index] = value\n        binding.previous = value\n        if target == nil then\n            -- No startup dump / feedback yet: first movement initializes it.\n            binding.caught = true\n        elseif not binding.caught then\n            local reached = math.abs(value - target) <= 1\n            local crossed = previous ~= nil and (previous - target) * (value - target) <= 0\n            binding.caught = reached or crossed\n        end\n        if not binding.caught then led(index, binding) return false end\n        -- Crossing establishes control. Suppress repeated identical CC values.\n        local changed = target ~= value\n        values[binding.key] = value\n        led(index, binding)\n        if changed then config.send(binding.channel, binding.cc, value) end\n        return changed\n    end\n    function P.receive(event)\n        if type(event) ~= \"table\" or event[2] ~= 176 then return end\n        local channel, cc, value = event[1], event[3], event[4]\n        if type(channel) ~= \"number\" or type(cc) ~= \"number\" or type(value) ~= \"number\" then return end\n        if channel < 0 or channel > 15 or cc < 0 or cc > 127 or value < 0 or value > 127 then return end\n        local id = key(channel, cc)\n        value = math.floor(value)\n        if values[id] == value then return end -- Own-value echo must not re-arm pickup.\n        values[id] = value\n        for index = 0, config.count - 1 do\n            local binding = bind(index)\n            if binding and binding.key == id then\n                binding.caught = false\n                binding.previous = physical[index]\n            end\n        end\n        if config.wake then config.wake() end\n        P.poll()\n    end\n    function P.touch()\n        if config.wake then config.wake() end\n        if wake_cooldown <= 0 then\n            -- Receivers restore locally; this handler must never re-broadcast.\n            gis(nil, nil, \"if grid_wake_local then grid_wake_local() end\")\n            wake_cooldown = 200\n        end\n    end\n    function P.start(system)\n        grxm(0, grxm(0) | 6) -- Handle internal Grid and external MIDI; retain USB routing.\n        system.midirx_cb = function(_, header, event) P.receive(event) end\n        P.poll()\n        gtt(0, 40) -- Dedicated pot-0 timer; leave gesture/screensaver timers alone.\n    end\n    function P.tick()\n        wake_cooldown = math.max(0, wake_cooldown - 40)\n        P.poll()\n        gtt(0, 40)\n    end\n    return P\nend\nreturn M\n"
+    }
+  ],
+  "createdAt": "2026-11-20T17:53:37.893Z",
+  "virtualPath": "",
+  "cloudId": "SAkpi1YPtoROJ9fCMPKJ",
+  "fileName": "updated po16.json",
+  "owner": "7KbEwPYqbDMTUjYqaPUiuzx1n8b2"
+}

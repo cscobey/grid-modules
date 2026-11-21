@@ -1,0 +1,305 @@
+{
+  "id": "0a73662d-5e69-4ba2-a0cc-1df6a0d15f42",
+  "modifiedAt": "2026-11-21T19:24:01.499002+00:00",
+  "name": "New VSN1R",
+  "description": "Keyboard and channel monitors plus MIDI-clocked four-track Orbit. Side button switches modes. Settings in System Setup.",
+  "type": "VSN1R",
+  "version": {
+    "major": "1",
+    "minor": "7",
+    "patch": "7"
+  },
+  "configType": "profile",
+  "configs": [
+    {
+      "controlElementNumber": 0,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] --[[Button Init]]"
+        },
+        {
+          "event": 3,
+          "config": "--[[@sbc]] self:bmo(0)self:bmi(0)self:bma(127)--[[@cb]] VSN1.pad(self)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] "
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 1,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] --[[Button Init]]"
+        },
+        {
+          "event": 3,
+          "config": "--[[@sbc]] self:bmo(0)self:bmi(0)self:bma(127)--[[@cb]] VSN1.pad(self)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] "
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 2,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] --[[Button Init]]"
+        },
+        {
+          "event": 3,
+          "config": "--[[@sbc]] self:bmo(0)self:bmi(0)self:bma(127)--[[@cb]] VSN1.pad(self)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] "
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 3,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] --[[Button Init]]"
+        },
+        {
+          "event": 3,
+          "config": "--[[@sbc]] self:bmo(0)self:bmi(0)self:bma(127)--[[@cb]] VSN1.pad(self)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] "
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 4,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] --[[Button Init]]"
+        },
+        {
+          "event": 3,
+          "config": "--[[@sbc]] self:bmo(0)self:bmi(0)self:bma(127)--[[@cb]] VSN1.pad(self)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] "
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 5,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] --[[Button Init]]"
+        },
+        {
+          "event": 3,
+          "config": "--[[@sbc]] self:bmo(0)self:bmi(0)self:bma(127)--[[@cb]] VSN1.pad(self)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] "
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 6,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] --[[Button Init]]"
+        },
+        {
+          "event": 3,
+          "config": "--[[@sbc]] self:bmo(0)self:bmi(0)self:bma(127)--[[@cb]] VSN1.pad(self)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] "
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 7,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] --[[Button Init]]"
+        },
+        {
+          "event": 3,
+          "config": "--[[@sbc]] self:bmo(0)self:bmi(0)self:bma(127)--[[@cb]] VSN1.pad(self)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] "
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 8,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] self:epmo(2)self:epma(127)self:epv0(0)self:epse(50)"
+        },
+        {
+          "event": 3,
+          "config": "--[[@sbc]] self:bmo(0)self:bmi(0)self:bma(127)--[[@cb]] VSN1.wheel(self)"
+        },
+        {
+          "event": 7,
+          "config": "--[[@cb]] VSN1.turn(self)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] "
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 9,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] --[[Button Init]]"
+        },
+        {
+          "event": 3,
+          "config": "--[[@sbc]] self:bmo(0)self:bmi(0)self:bma(127)--[[@sglc]] self:glc(-1,{{-1,-1,-1,1}})self:glp(-1,-1)--[[@cb]] VSN1.select(self)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] "
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 10,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] --[[Button Init]]"
+        },
+        {
+          "event": 3,
+          "config": "--[[@sbc]] self:bmo(0)self:bmi(0)self:bma(127)--[[@sglc]] self:glc(-1,{{-1,-1,-1,1}})self:glp(-1,-1)--[[@cb]] VSN1.select(self)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] "
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 11,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] --[[Button Init]]"
+        },
+        {
+          "event": 3,
+          "config": "--[[@sbc]] self:bmo(0)self:bmi(0)self:bma(127)--[[@sglc]] self:glc(-1,{{-1,-1,-1,1}})self:glp(-1,-1)--[[@cb]] VSN1.select(self)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] "
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 12,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] --[[Button Init]]"
+        },
+        {
+          "event": 3,
+          "config": "--[[@sbc]] self:bmo(0)self:bmi(0)self:bma(127)--[[@sglc]] self:glc(-1,{{-1,-1,-1,1}})self:glp(-1,-1)--[[@cb]] VSN1.select(self)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] "
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 13,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] glsb(255)"
+        },
+        {
+          "event": 8,
+          "config": "--[[@cb]] VSN1.draw(self)"
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 255,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@gcfg]] SAVER_DOTS=72 --[[slider,24,88,1]] --[[Blinking dots]]SAVER_BRIGHT=65 --[[slider,10,100,1]] --[[Dot brightness]]DIST_LOOP_CC=85 --[[slider,-1,127,1]] --[[Loop CC disabled at minus one]]ORBIT_VELOCITY=100 --[[slider,1,127,1]] --[[Orbit velocity]]ORBIT_HOLD_MS=700 --[[slider,300,2000,100]] --[[Orbit randomize hold]]--[[@cb]] if VSN1 and VSN1.release_all then VSN1.release_all() end local p=string.format(\"/%02X/vsn1\",gpc()) package.loaded[p]=nil VSN1=require(p) VSN1.init(self)"
+        },
+        {
+          "event": 4,
+          "config": "--[[@cb]] VSN1.toggle_mode()"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] VSN1.tick()"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "name": "vsn1.lua",
+      "content": "-- VSN1R: keyboard, channel monitors and MIDI-clocked Orbit.\nlocal M = {}\nlocal hp=string.format(\"/%02X/screen_header\",gpc())\npackage.loaded[hp]=nil\nlocal kp=string.format(\"/%02X/keyboard_view\",gpc())\npackage.loaded[kp]=nil\nlocal keyboard=require(kp)\nlocal monitor_path = string.format(\"/%02X/plaits_monitor\", gpc())\npackage.loaded[monitor_path] = nil\nlocal monitor = require(monitor_path)\nlocal dp=string.format(\"/%02X/disting_monitor\",gpc())\npackage.loaded[dp]=nil\nlocal disting=require(dp)\nlocal saver_path = string.format(\"/%02X/vsn_saver\", gpc())\npackage.loaded[saver_path] = nil\nlocal saver = require(saver_path)\nlocal op=string.format(\"/%02X/orbit\",gpc())\npackage.loaded[op]=nil\nlocal orbit=require(op)\nlocal wake_sent = false\nlocal held = {}\nlocal modifiers, pad_down = {}, {}\nlocal timer, idle_ms = 14, 600000\nlocal frame_ms, keyboard_ms = 40, 1000\nlocal idle_elapsed = 0\nlocal monitor_pending = false\nlocal mode=\"keyboard\"\nlocal clock_running,clock_phase=false,0\n\nlocal function clamp(value, low, high)\n    return math.max(low, math.min(high, value))\nend\n\nlocal function pad_pitch(index)\n    local scale = Sc[Si]\n    return 12 + 12 * (O + math.floor(index / #scale)) + R + scale[index % #scale + 1]\nend\n\nlocal function note_off(channel, pitch)\n    gms(channel, 128, pitch, 0)\nend\n\nfunction M.release_all()\n    for index, note in pairs(held) do\n        note_off(note.channel, note.pitch)\n        held[index] = nil\n        if Keys then Keys[index + 1] = false end\n    end\n    if #orbit.tr==4 then orbit.stop() end\n    Redraw = 1\nend\n\nfunction M.restore_leds()\n    if mode==\"orbit\" then orbit.leds() return end\n    local color = Colors[Ch + 1]\n    for index = 0, 12 do\n        local value = index < 8 and (Keys[index + 1] and 127 or 0) or (Sel == index - 8 and 127 or 0)\n        ele[index]:glc(1, {{color[1], color[2], color[3], 1}})\n        ele[index]:glp(1, value)\n    end\n    local dim, bright = {}, {}\n    for i = 1, 3 do dim[i], bright[i] = math.floor(color[i] * 0.25), math.floor(color[i] * 0.75) end\n    ele[8]:glc(2, {{dim[1],dim[2],dim[3],1},{bright[1],bright[2],bright[3],1},{dim[1],dim[2],dim[3],1}})\n    ele[8]:glp(2, 127)\nend\n\nfunction M.activity()\n    local was_asleep = p_s\n    p_s, idle_elapsed = false, 0\n    Redraw = 1\n    if was_asleep then saver.reset() M.restore_leds() end\nend\n\nfunction M.user_activity()\n    M.activity()\n    if not wake_sent then\n        gis(nil, nil, \"if grid_wake_local then grid_wake_local() end\")\n        wake_sent = true\n    end\nend\n\nfunction M.start_saver()\n    if mode == \"orbit\" or next(held) then return end\n    p_s, idle_elapsed = true, idle_ms\n    saver.reset()\n    saver.tick()\n    Redraw = 1\n    get(13, \"ld\")\n    gtt(timer, 100)\nend\n\nfunction M.init(self)\n    Sc={{0,1,2,3,4,5,6,7,8,9,10,11},{0,2,4,5,7,9,11},{0,2,3,5,7,9,10},{0,1,3,5,7,8,10},{0,2,4,6,7,9,11},{0,2,4,5,7,9,10},{0,2,3,5,7,8,10},{0,2,4,7,9},{0,3,5,7,10}}\n    Sn={\"CHROMATIC\",\"IONIAN\",\"DORIAN\",\"PHRYGIAN\",\"LYDIAN\",\"MIXOLYDIAN\",\"AEOLIAN\",\"MAJOR PENT\",\"MINOR PENT\"}\n    Rn={\"C\",\"C#\",\"D\",\"D#\",\"E\",\"F\",\"F#\",\"G\",\"G#\",\"A\",\"A#\",\"B\"}\n    Colors={{255,0,0},{255,128,0},{255,255,0},{0,255,0},{0,255,255},{0,0,255},{128,0,255},{128,128,255}}\n    W={255,255,255}\n    B={0,0,0}\n    Chn={\"OVERTONE\",\"PLAITS\",\"DISTING\",\"CH 5\",\"CH 6\",\"ZOIA\",\"CH 8\"}\n    ChX={184,219,200,252,252,252,252}\n    Rx={290,275,290,275,290,290,275,290,275,290,275,290}\n    Keys={false,false,false,false,false,false,false,false}\n    Si=2 R=0 O=0 Kp={0,0,0,0,0,0,0,0}\n    Kx={0,1,2,3,4,5,6,7}\n    Kb={0,0,0,0,0,0,0,0}\n    Px={0,1,1,2,2,3,4,4,5,5,6,6}\n    Pb={0,1,0,1,0,0,1,0,1,0,1,0}\n    Ch=3\n    Sel=0\n    Redraw=1\n    held = {}\n    modifiers, pad_down = {}, {}\n    mode=\"keyboard\"\n    clock_running,clock_phase=false,0\n    idle_elapsed = 0\n    monitor_pending = false\n    -- Receive the actual MIDI stream from Grid neighbors and external sources.\n    -- Preserve the existing USB-forwarding bit while enabling RX handling.\n    grxm(0, grxm(0) | 6)\n    self.midirx_cb = function(_, header, event) M.midi_receive(event) end\n    self.rtmrx_cb=function(_,header,byte) M.realtime(byte) end\n    grxm(2,7)\n    r_s = M.activity -- Receive wake-ups locally without forwarding them.\n    grid_wake_local = M.activity\n    grid_saver_start = M.start_saver\n    wake_sent = false\n    saver.reset()\n    orbit.init()\n    gis(nil,nil,\"if grid_wake_local then grxm(2,7) end\")\n    M.activity()\n    gtp(timer)\n    gtt(timer, keyboard_ms)\nend\n\nfunction M.toggle_mode()\n    M.release_all()\n    modifiers,pad_down={},{}\n    mode=mode==\"keyboard\" and \"orbit\" or \"keyboard\"\n    Sel=0\n    if mode==\"orbit\" then orbit.enter(Ch,clock_running,clock_phase) end\n    M.restore_leds()\n    M.user_activity()\n    gtp(timer)\n    gtt(timer,mode==\"orbit\" and frame_ms or keyboard_ms)\nend\n\nfunction M.wheel(self)\n    if mode==\"orbit\" then\n        orbit.wheel(self:bst()>0,self:bel())\n        M.user_activity()\n    end\nend\n\nfunction M.realtime(byte)\n    if byte==250 then clock_running,clock_phase=true,0\n    elseif byte==251 then clock_running=true\n    elseif byte==252 then clock_running=false end\n    if mode==\"orbit\" then orbit.rtm(byte) end\n    if byte==248 and clock_running then clock_phase=(clock_phase+1)%6 end\nend\n\nfunction M.pad(self)\n    local index, velocity = self:ind(), self:bst()\n    if mode==\"orbit\" then\n        orbit.pad(index,velocity>0,self:bel())\n        M.user_activity()\n        return\n    end\n    local color = Colors[Ch + 1]\n    self:glc(1, {{color[1], color[2], color[3], 1}})\n    self:glp(1, velocity)\n    if velocity > 0 then\n        if held[index] then note_off(held[index].channel, held[index].pitch) end\n        local pitch = pad_pitch(index)\n        held[index] = {pitch = pitch, channel = Ch}\n        Kp[index + 1], Keys[index + 1] = pitch % 12, true\n        gms(Ch, 144, pitch, velocity)\n        monitor.note(Ch, pitch)\n        disting.note(Ch,pitch)\n    else\n        local note = held[index]\n        if note then\n            note_off(note.channel, note.pitch)\n            held[index] = nil\n        end\n        Keys[index + 1] = false\n    end\n    pad_down[index] = velocity > 0\n    M.user_activity()\nend\n\nfunction M.select(self)\n    local index,pressed=self:ind(),self:bst()>0\n    if mode==\"orbit\" then\n        if pressed and not modifiers[index] then orbit.setpar(index-8) end\n        modifiers[index]=pressed\n        M.user_activity()\n        return\n    end\n    if (index==11 or index==12) and pressed and not modifiers[index] then\n        Ch=(Ch+(index==11 and -1 or 1))%8\n    end\n    modifiers[index]=pressed\n    if mode==\"keyboard\" then\n        Sel=modifiers[9] and 1 or modifiers[10] and 2 or 0\n    end\n    M.restore_leds()\n    M.user_activity()\nend\n\nfunction M.turn(self)\n    local direction = self:epva() == 1 and 1 or -1\n    if mode==\"orbit\" then\n        orbit.jog(direction)\n        M.user_activity()\n        return\n    elseif modifiers[9] then Si=clamp(Si+direction,1,#Sc)\n    elseif modifiers[10] then R=clamp(R+direction,0,11)\n    elseif not modifiers[11] and not modifiers[12] then O=clamp(O+direction,0,5)\n    end\n    local color = Colors[Ch + 1]\n    local dim, bright = {}, {}\n    for i = 1, 3 do\n        dim[i], bright[i] = math.floor(color[i] * 0.25), math.floor(color[i] * 0.75)\n    end\n    self:glc(2, {{dim[1],dim[2],dim[3],1}, {bright[1],bright[2],bright[3],1}, {dim[1],dim[2],dim[3],1}})\n    M.user_activity()\nend\n\n-- System MIDI RX handler: observe only, never echo MIDI.\nfunction M.midi_receive(event)\n    if type(event) ~= \"table\" or (event[1] ~= 2 and event[1] ~= 3) then return end\n    if event[2] == 176 then\n        M.cc(event[1], event[3], event[4])\n    elseif event[2] == 144 and event[4] > 0 then\n        monitor.note(event[1], event[3])\n        disting.note(event[1],event[3])\n        if Ch == event[1] then M.request_monitor() end\n    end\nend\n\n-- Receives observed CC commands directly from the PO16, without MIDI echo.\nfunction M.request_monitor()\n    M.activity()\n    if mode == \"keyboard\" and not monitor_pending then\n        monitor_pending = true\n        gtt(timer, 80)\n    end\nend\n\nfunction M.cc(channel, cc, value)\n    local changed=monitor.receive(channel,cc,value)\n    changed=disting.receive(channel,cc,value) or changed\n    if changed and Ch==channel then M.request_monitor() end\nend\n\nfunction M.draw(self)\n    if Redraw ~= 1 then return end\n    if p_s then\n        Redraw = 0\n        saver.draw(self)\n    elseif mode == \"orbit\" then\n        Redraw = 0\n        orbit.draw(self)\n    elseif Ch == 2 then\n        Redraw = 0\n        monitor.draw(self)\n    elseif Ch==3 then\n        Redraw=0\n        disting.draw(self)\n    else keyboard.draw(self) end\nend\n\nfunction M.tick()\n    wake_sent = false\n    monitor_pending = false\n    local delay = mode == \"keyboard\" and (Ch == 2 or Ch == 3) and 80 or keyboard_ms\n    if mode == \"orbit\" then\n        orbit.watchdog()\n        delay = frame_ms\n        Redraw = 1\n    else\n        if next(held) then idle_elapsed = 0\n        elseif not p_s then idle_elapsed = idle_elapsed + delay end\n        if idle_elapsed >= idle_ms then p_s = true end\n        if p_s then saver.tick() delay = 100 Redraw = 1 end\n    end\n    if Redraw == 1 then get(13, \"ld\") end\n    gtt(timer, delay)\nend\n\nreturn M\n"
+    },
+    {
+      "name": "plaits_monitor.lua",
+      "content": "-- Official Mutable Instruments Plaits 1.2 firmware engine order (blue, green, red).\n-- CCs are observed PO16 commands, not feedback from the Plaits audio/CV inputs.\nlocal M = {}\nlocal header=require(string.format(\"/%02X/screen_header\",gpc()))\nlocal values, last_root, chord_index = {}, nil, 0\nlocal engines = {\n    \"VA + VCF\", \"PHASE DISTORTION\", \"6-OP FM: BANK 1\", \"6-OP FM: BANK 2\",\n    \"6-OP FM: BANK 3\", \"WAVE TERRAIN\", \"STRING MACHINE\", \"CHIPTUNE / ARPS\",\n    \"VIRTUAL ANALOG\", \"WAVESHAPING\", \"2-OP FM\", \"GRANULAR FORMANT\",\n    \"HARMONIC OSC\", \"WAVETABLE\", \"CHORDS\", \"SPEECH\",\n    \"GRANULAR SWARM\", \"FILTERED NOISE\", \"PARTICLE NOISE\", \"INHARMONIC STRING\",\n    \"MODAL RESONATOR\", \"BASS DRUM\", \"SNARE DRUM\", \"HI-HAT\"\n}\nlocal chords = {\"OCTAVES\", \"FIFTH\", \"sus4\", \"minor\", \"m7\", \"m9\", \"m11\", \"6/9\", \"maj9\", \"maj7\", \"major\"}\nlocal controls = {\n    {71, \"MODE\"}, {72, \"TIMBRE\"}, {73, \"MORPH\"}, {74, \"HARMONICS\"},\n    {7, \"ATTACK\"}, {1, \"DECAY\"}, {2, \"SUSTAIN\"}, {10, \"RELEASE\"}\n}\n-- Default: only an estimate assuming CC 0..127 covers the entire parameter.\n-- Set calibrated=true ONLY after matching the FH-2 voltage range and Plaits\n-- panel offsets/attenuverters. Alternate firmware/chord tables need new data.\nM.mapping = {model_low = 0, model_high = 127, harmonics_low = 0, harmonics_high = 127, calibrated = false}\n\nlocal function clamp(x, lo, hi) return math.max(lo, math.min(hi, x)) end\nlocal function normalized(value, low, high)\n    if high == low then return 0 end\n    return clamp((value - low) / (high - low), 0, 1)\nend\n\nfunction M.receive(channel, cc, value)\n    if channel ~= 2 or type(value) ~= \"number\" or value < 0 or value > 127 then return false end\n    local known = false\n    for _, control in ipairs(controls) do if control[1] == cc then known = true break end end\n    if not known then return false end\n    if values[cc] == math.floor(value) then return false end\n    values[cc] = math.floor(value)\n    if cc == 74 then\n        -- Stock ChordBank: 11 chords, parameter*1.02, hysteresis=0.075.\n        local q = normalized(value, M.mapping.harmonics_low, M.mapping.harmonics_high) * 11.22 - 0.5\n        local sign = q > chord_index and -1 or 1\n        chord_index = clamp(math.floor(q + sign * 0.075 + 0.5), 0, 10)\n    end\n    return true\nend\n\nfunction M.note(channel, pitch)\n    if channel == 2 then last_root = pitch end\nend\n\nfunction M.engine()\n    if values[71] == nil then return nil end\n    return clamp(math.floor(normalized(values[71], M.mapping.model_low, M.mapping.model_high) * 23 + 0.5) + 1, 1, 24)\nend\n\nfunction M.chord()\n    local engine = M.engine()\n    if engine ~= 7 and engine ~= 8 and engine ~= 15 then return nil end\n    if values[74] == nil then return nil end\n    return chords[chord_index + 1]\nend\n\nlocal function point(x) return math.floor(x + 0.5) end\n\nlocal function knob(self, x, y, cc, label, color)\n    local radius, value = 16, values[cc]\n    local muted = {65, 70, 78}\n    local previous_x, previous_y\n    for step = 0, 12 do\n        local angle = math.rad(135 + step * 270 / 12)\n        local px, py = point(x + math.cos(angle) * radius), point(y + math.sin(angle) * radius)\n        if previous_x then self:ldl(previous_x, previous_y, px, py, muted) end\n        previous_x, previous_y = px, py\n    end\n    if value ~= nil then\n        local angle = math.rad(135 + value / 127 * 270)\n        self:ldl(x, y, point(x + math.cos(angle) * (radius - 3)), point(y + math.sin(angle) * (radius - 3)), color)\n    end\n    self:ldft(label, x - #label * 4, y - 27, 8, W)\n    local text = value == nil and \"--\" or tostring(value)\n    self:ldft(text, x - #text * 4, y + 19, 8, color)\nend\n\nlocal function envelope(self, color, observed)\n    local env = observed or values\n    local x0, baseline, peak = 18, 211, 151\n    local a, d, sustain, r = env[7], env[1], env[2], env[10]\n    -- FH-2-style ADSR shape, using relative rather than calibrated times.\n    -- Zero time has zero width. Unknown values stay at zero, not an invented 64.\n    local aw = (a or 0) / 127 * 75\n    local dw = (d or 0) / 127 * 61\n    local rw = (r or 0) / 127 * 75\n    local level = (sustain or 0) / 127\n    local x1 = x0 + aw\n    local x2 = x1 + dw\n    -- Keep A/D/R widths independent; the sustain hold fills the remaining axis.\n    local x4 = 302\n    local x3 = x4 - rw\n    local sy = baseline - level * 60\n    local muted = {45, 50, 58}\n    self:ldl(x0, baseline, 302, baseline, muted)\n    if aw == 0 and dw == 0 and level == 0 then\n        -- Collapsed zero-duration A/D stages have no visible peak.\n        self:ldl(x0, baseline, 302, baseline, color)\n    else\n        self:ldl(x0, baseline, point(x1), peak, color)\n        self:ldl(point(x1), peak, point(x2), point(sy), color)\n        self:ldl(point(x2), point(sy), point(x3), point(sy), color)\n        self:ldl(point(x3), point(sy), point(x4), baseline, color)\n    end\n    for i, control in ipairs({{7,\"A\"},{1,\"D\"},{2,\"S\"},{10,\"R\"}}) do\n        local value = env[control[1]]\n        self:ldft(control[2] .. \" \" .. (value == nil and \"--\" or value), 10 + (i - 1) * 77, 225, 8, W)\n    end\nend\n\nM.envelope = envelope\n\nfunction M.draw(self)\n    local color = Colors[3]\n    self:ldaf(0, 0, 319, 239, B)\n    header.draw(self,\"PLAITS  CH 3\",color)\n    local engine = M.engine()\n    local prefix = M.mapping.calibrated and \"\" or \"EST \"\n    local title = engine and (prefix .. engine .. \"/24 \" .. engines[engine]) or \"MODEL --/24\"\n    self:ldft(title, 8, 18, 8, W)\n    knob(self, 160, 60, 74, \"HARMONICS\", color)\n    knob(self, 65, 88, 72, \"TIMBRE\", color)\n    knob(self, 255, 88, 73, \"MORPH\", color)\n    local chord = M.chord()\n    if chord then\n        local text = prefix .. chord\n        self:ldft(text, 160 - #text * 4, 105, 8, color)\n    end\n    self:ldl(8, 121, 311, 121, {65, 70, 78})\n    self:ldft(\"FH-2 ADSR\", 8, 130, 8, color)\n    local root_text = \"--\"\n    if last_root then\n        root_text = Rn[last_root % 12 + 1] .. (math.floor(last_root / 12) - 1)\n    end\n    self:ldft(root_text, 144, 130, 8, W)\n    envelope(self, color)\n    self:ldsw()\nend\n\nreturn M\n"
+    },
+    {
+      "name": "vsn_saver.lua",
+      "content": "-- Multicolor blinking dots; clear both entry and every animation frame.\nlocal M = {}\nlocal lights, dots, blank\nlocal black={0,0,0}\nfunction M.reset() lights,dots,blank={},{},true end\nfunction M.tick()\n    local count=math.floor(math.max(24,math.min(88,SAVER_DOTS or 72)))\n    for i=1,count do\n        local q=dots[i]\n        if not q then\n            local size=math.random(2,4)\n            q={x=math.random(0,320-size),y=math.random(0,240-size),size=size,\n                on=math.random(1,3)==1,ticks=math.random(2,16),color=math.random(1,8)}\n            dots[i]=q\n        end\n        q.ticks=q.ticks-1\n        if q.ticks<=0 then\n            q.on=not q.on\n            q.ticks=q.on and math.random(4,15) or math.random(3,25)\n            if q.on then\n                q.color=math.random(1,8)\n                q.x,q.y=math.random(0,320-q.size),math.random(0,240-q.size)\n            end\n        end\n    end\n    for i=#dots,count+1,-1 do dots[i]=nil end\n    for index = 0, 12 do\n        local q = lights[index]\n        if not q then\n            q = {on = false, ticks = math.random(2, 15), color = math.random(1, 8), burst = 0}\n            lights[index] = q\n        end\n        q.ticks = q.ticks - 1\n        if q.ticks <= 0 then\n            q.on = not q.on\n            if q.on then\n                q.ticks = math.random(7, 15)\n                q.burst = math.random(1, 6) == 1 and math.random(4, 8) or 0\n            else\n                q.ticks, q.color, q.burst = math.random(17, 38), math.random(1, 8), 0\n            end\n        end\n        local visible = q.on\n        if visible and q.burst > 0 then\n            q.burst = q.burst - 1\n            visible = q.burst % 2 ~= 0\n        end\n        local color = visible and Colors[q.color] or B\n        local element = ele[index]\n        element:glc(1, {{color[1], color[2], color[3], 1}})\n        element:glp(1, visible and 127 or 0)\n        if index == 8 then\n            element:glc(2, {{color[1], color[2], color[3], 1}})\n            element:glp(2, visible and 127 or 0)\n        end\n    end\nend\n\n\n\n\n\n\nfunction M.draw(self)\n    -- Full background clear must come first, even if the last page had lines.\n    self:ldaf(0,0,319,239,black)\n    if blank then\n        blank=false\n        self:ldsw()\n        return -- Show a completely black frame before the animation starts.\n    end\n    local brightness=math.max(10,math.min(100,SAVER_BRIGHT or 65))/100\n    for _,q in ipairs(dots) do\n        if q.on then\n            local c=Colors[q.color]\n            local color={math.floor(c[1]*brightness+0.5),math.floor(c[2]*brightness+0.5),math.floor(c[3]*brightness+0.5)}\n            self:ldaf(q.x,q.y,q.x+q.size-1,q.y+q.size-1,color)\n        end\n    end\n    self:ldsw()\nend\nreturn M\n"
+    },
+    {
+      "name": "disting_monitor.lua",
+      "content": "-- Channel 4 Disting envelope and loop monitor.\nlocal M = {}\nlocal header=require(string.format(\"/%02X/screen_header\",gpc()))\nlocal values, note = {}, nil\nlocal plaits=require(string.format(\"/%02X/plaits_monitor\",gpc()))\nlocal function mapped(cc) return type(cc)=='number' and cc>=0 and cc<=127 end\nfunction M.receive(channel,cc,value)\n    if channel~=3 or type(value)~='number' or value<0 or value>127 then return false end\n    local known=cc==7 or cc==1 or cc==2 or cc==10\n        or (mapped(DIST_LOOP_CC) and cc==DIST_LOOP_CC)\n\n    if not known then return false end\n    value=math.floor(value)\n    if values[cc]==value then return false end\n    values[cc]=value\n    return true\nend\nfunction M.note(channel,pitch)\n    if channel~=3 then return false end\n    note=pitch\n    return true\nend\nfunction M.draw(self)\n    local color=Colors[4]\n    self:ldaf(0,0,319,239,B)\n    header.draw(self,'DISTING  CH 4',color)\n    local loop=mapped(DIST_LOOP_CC) and values[DIST_LOOP_CC] or nil\n    self:ldft('LOOP '..(loop==nil and '--' or (loop>=64 and 'ON' or 'OFF')),8,30,8,color)\n    local text=note and (Rn[note%12+1]..(math.floor(note/12)-1)) or '--'\n    self:ldft('NOTE '..text,8,52,8,W)\n    self:ldl(8,117,311,117,{65,70,78})\n    self:ldft('ENVELOPE',8,130,8,color)\n    plaits.envelope(self,color,values)\n    self:ldsw()\nend\nreturn M\n"
+    },
+    {
+      "name": "screen_header.lua",
+      "content": "-- Consistent instrument/scale row with the root right-aligned beneath it.\nlocal M={}\nfunction M.draw(self,title,color)\n    self:ldft(title,8,6,8,color)\n    local scale=Sn[Si]\n    local root='ROOT '..Rn[R+1]\n    self:ldft(scale,312-#scale*8,6,8,Sel==1 and color or W)\n    self:ldft(root,312-#root*8,30,8,Sel==2 and color or W)\nend\nreturn M\n"
+    },
+    {
+      "name": "keyboard_view.lua",
+      "content": "-- Keyboard drawing, separate from the performance event handlers.\nlocal M={}\nlocal header=require(string.format(\"/%02X/screen_header\",gpc()))\nfunction M.draw(self)\n    if Redraw==1 then Redraw=0 local active_keys, pitch_classes = Keys, Kp\n    local c=Colors[Ch+1]self:ldaf(0,0,319,239,c)self:ldrrf(2,2,317,237,4,B)local ci=Ch==0 and 1 or Ch local title=(Ch==1 and 'TWINCUSSION' or Chn[ci])..'  CH '..(Ch+1) header.draw(self,title,c)local x,y,w,h,bk=37,70,35,100,50 self:ldr(x,y,x+245,y+h,c)for i=1,6 do if i==1 or i==2 or i==4 or i==5 or i==6 then self:ldl(x+i*w,y+bk,x+i*w,y+h,c)else self:ldl(x+i*w,y,x+i*w,y+h,c)end end for i=1,8 do if active_keys[i]then local p=pitch_classes[i]local k=Px[p+1]if Pb[p+1]==0 then self:ldaf(x+k*w+3,y+bk+2,x+(k+1)*w-2,y+h-2,c)end end end for i=1,5 do local k=x+({1,2,4,5,6})[i]*w-7 self:ldaf(k,y,k+14,y+bk,B)self:ldr(k,y,k+14,y+bk,c)end for i=1,8 do if active_keys[i]and Pb[pitch_classes[i]+1]==1 then local k=Px[pitch_classes[i]+1]self:ldaf(x+k*w-6,y,x+k*w+7,y+bk,c)end end self:ldft(\"OCT \"..O,10,217,12,W)self:ldsw()end\nend\n\nreturn M\n"
+    },
+    {
+      "name": "orbit.lua",
+      "content": "-- Adapted from the community/recommended ORBIT VSN1 profile Ql1asJtLjEodc6GA02Ya.\n-- Original preserved in references/orbit/orbit-original.lua. External MIDI clock only.\n-- Sends MIDI notes (e.g. to an Ableton Drum Rack). Loaded from System Setup.\n\nlocal O = {}\n\nlocal COL = {{255, 120, 0}, {0, 200, 255}, {255, 0, 170}, {170, 255, 0}}\nlocal BG, GREY, DARK, WHITE, ACC = {0, 0, 0}, {120, 120, 120}, {38, 38, 46}, {255, 255, 255}, {255, 140, 0}\nlocal function clamp(v, a, b) if v < a then return a elseif v > b then return b end return v end\nlocal CX, CY = 160, 124\nlocal RAD, DOT = {106, 82, 58, 34}, {6, 5, 4, 3}\nlocal PNAME = {\"HITS\", \"STEPS\", \"ROT\", \"NOTE\"}\nlocal NN = {\"C\", \"C#\", \"D\", \"D#\", \"E\", \"F\", \"F#\", \"G\", \"G#\", \"A\", \"A#\", \"B\"}\n-- track note = scale degree (0..27 = 4 octaves), always inside the key\nfunction O.note(t)\n  local d=O.tr[t].d\n  local sc=Sc[Si]\n  return clamp(12+12*_G.O+R+12*(d//#sc)+sc[d%#sc+1],0,127)\nend\n\nfunction O.nname(n) return NN[n % 12 + 1] .. (n // 12 - 1) end\n\nO.tr = {}\nO.sel, O.par = 1, 1\nO.play = false\nO.acc, O.jd, O.jt = 0, false, false   -- jog accumulator, wheel held, turned while held\nO.ctr, O.cc, O.due = -1, 0, 0\nO.on = {}\nO.full, O.stepd, O.infod = true, false, true\n\nlocal function dim(c, k) return {math.floor(c[1] * k), math.floor(c[2] * k), math.floor(c[3] * k)} end\n\n-- Euclidean pattern: hit at step i if ((i + rot) * hits) mod steps < hits\nfunction O.calc(t)\n  local tr = O.tr[t]\n  tr.h = clamp(tr.h, 0, tr.s)\n  tr.r = clamp(tr.r, 0, tr.s - 1)\n  tr.pat, tr.x, tr.y = {}, {}, {}\n  for i = 0, tr.s - 1 do\n    tr.pat[i] = ((i + tr.r) * tr.h) % tr.s < tr.h and tr.h > 0\n    local a = 2 * math.pi * i / tr.s - math.pi / 2\n    tr.x[i] = math.floor(CX + math.cos(a) * RAD[t] + 0.5)\n    tr.y[i] = math.floor(CY + math.sin(a) * RAD[t] + 0.5)\n  end\nend\n\nfunction O.init()\n  local d={{4,16,0},{2,16,4},{7,16,0},{3,5,0}}\n  local degrees={0,4,9,14}\n  for t=1,4 do\n    O.tr[t]={h=d[t][1],s=d[t][2],r=d[t][3],d=degrees[t],mute=false}\n    O.calc(t)\n  end\n  O.channel=Ch\n  O.on={}\n  O.sel,O.par=1,1\n  O.full,O.infod,O.stepd=true,true,false\n  O.down={}\n  O.last_clock=nil\n  O.clock_lost=false\n  O.play=false\n  O.ctr,O.cc=-1,0\nend\n\nfunction O.enter(channel,running,phase)\n  O.channel=channel\n  O.full,O.infod,O.last=true,true,-40000\n  O.down={}\n  O.jd,O.jt=false,false\n  if running then O.start() O.cc=phase or 0 end\n  O.leds()\nend\n\n-- ---------- transport ----------\nlocal function notesoff()\n  for t = 1, 4 do\n    if O.on[t] then gms(O.channel, 128, O.on[t], 0) O.on[t] = nil end\n  end\nend\n\nfunction O.start()\n  O.play, O.ctr, O.cc = true, -1, 0\n  O.last_clock=nil\n  O.clock_lost=false\n  O.infod = true\nend\n\nfunction O.stop()\n  O.play = false\n  notesoff()\n  O.full, O.infod = true, true\n  O.leds()\nend\n\nfunction O.toggle() if O.play then O.stop() else O.start() end end\n\nfunction O.advance()\n  notesoff()\n  O.ctr = O.ctr + 1\n  for t = 1, 4 do\n    local tr = O.tr[t]\n    local p = O.ctr % tr.s\n    tr.hit = tr.pat[p] and not tr.mute\n    if tr.hit then\n      local n = O.note(t)\n      gms(O.channel, 144, n, ORBIT_VELOCITY or 100)\n      O.on[t] = n\n    end\n  end\n  O.stepd = true\n  O.flash()\nend\n\n-- No timer advances the pattern: only incoming MIDI Clock can step it.\nfunction O.watchdog()\n  if O.play and O.last_clock and gmicros()-O.last_clock>750000 then\n    O.stop()\n    O.clock_lost=true\n    O.infod=true\n  end\nend\n\n-- external MIDI clock: 24 ppqn -> 6 ticks per 16th\nfunction O.rtm(b)\n  if b == 248 then\n    O.last_clock=gmicros()\n    if O.play then\n      if O.cc % 6 == 0 then O.advance() end\n      O.cc = (O.cc + 1)%6\n    end\n  elseif b == 250 then O.start()\n  elseif b == 251 then O.play = true O.last_clock=nil O.clock_lost=false O.infod = true\n  elseif b == 252 then O.stop() end\nend\n\n-- ---------- editing ----------\nfunction O.select(t)\n  O.sel = t\n  O.infod = true\n  O.leds()\nend\n\nfunction O.mute(t)\n  O.tr[t].mute = not O.tr[t].mute\n  if O.tr[t].mute and O.on[t] then gms(O.channel,128,O.on[t],0) O.on[t]=nil end\n  O.full, O.infod = true, true\n  O.leds()\nend\n\n-- 4th small button cycles NOTE -> ROOT -> SCALE\nfunction O.setpar(p)\n  if p == 4 and O.par >= 4 then O.par = O.par % 6 + 1 if O.par < 4 then O.par = 4 end\n  else O.par = p end\n  O.infod = true\nend\n\n-- wheel button: press = held; release = play/stop, long hold = randomize all\nfunction O.jpress() O.jd, O.jt = true, false O.infod = true end\nfunction O.jrel(ms)\n  O.jd = false\n  O.infod = true\n  if O.jt then return end\n  if ms >= (ORBIT_HOLD_MS or 700) then O.randall() else O.toggle() end\nend\n\n-- The host profile keeps its relative +/-1 endless mode.\nfunction O.jog(n)\n  if n==0 then return end\n  if O.jd then\n    O.jt=true\n    ORBIT_VELOCITY=clamp((ORBIT_VELOCITY or 100)+n,1,127)\n    O.infod=true\n    return\n  end\n  local tr=O.tr[O.sel]\n  if O.par==1 then tr.h=clamp(tr.h+n,0,tr.s)\n  elseif O.par==2 then tr.s=clamp(tr.s+n,1,16)\n  elseif O.par==3 then tr.r=(tr.r+n)%tr.s\n  elseif O.par==4 then tr.d=clamp(tr.d+n,0,#Sc[Si]*4-1)\n  elseif O.par==5 then R=(R+n)%12 O.infod=true return\n  else Si=(Si-1+n)%#Sc+1 O.infod=true return end\n  O.calc(O.sel)\n  if O.par==4 then O.infod=true else O.full=true end\nend\n\nfunction O.pad(index,pressed,ms)\n  if pressed then\n    if O.down[index] then return end\n    O.down[index]=true\n    if index<4 then O.select(index+1) else O.mute(index-3) end\n  elseif O.down[index] then\n    O.down[index]=false\n    if index<4 and ms>=(ORBIT_HOLD_MS or 700) then O.rand(index+1) end\n  end\nend\n\nfunction O.wheel(pressed,ms)\n  if pressed and not O.jd then O.jpress()\n  elseif not pressed and O.jd then O.jrel(ms) end\nend\n\nfunction O.rand(t)\n  local tr = O.tr[t]\n  tr.s = math.random(5, 16)\n  tr.h = math.random(1, tr.s // 2 + 1)\n  tr.r = math.random(0, tr.s - 1)\n  tr.d = math.random(0, 20)\n  O.calc(t)\n  O.full, O.infod = true, true\nend\n\nfunction O.randall() for t = 1, 4 do O.rand(t) end end\n\n-- ---------- LEDs ----------\n-- buttons 0-3: track select (selected = bright). buttons 4-7: hit flash / mute (red)\nO.lv = {}\nfunction O.leds()\n  for t = 1, 4 do\n    local a, b, c = ele[t - 1], ele[t + 3], COL[t]\n    if a then a:glc(1, {{c[1], c[2], c[3], 1}}) a:glp(1, t == O.sel and 255 or 20) end\n    if b then\n      if O.tr[t].mute then b:glc(1, {{255, 0, 0, 1}}) else b:glc(1, {{c[1], c[2], c[3], 1}}) end\n    end\n    O.lv[t] = -1\n  end\n  O.flash()\nend\n\n-- per step: only touch LEDs whose brightness actually changes\nfunction O.flash()\n  for t = 1, 4 do\n    local tr = O.tr[t]\n    local v = tr.mute and 40 or ((O.play and tr.hit) and 255 or 15)\n    if v ~= O.lv[t] and ele[t + 3] then ele[t + 3]:glp(1, v) O.lv[t] = v end\n  end\nend\n\n-- ---------- drawing ----------\n-- Minimal + fast: dots only, two short text lines, max ~25 screen updates/s.\nlocal GREEN, RED = {40, 220, 120}, {255, 60, 60}\nO.last = 0\n\nlocal function dot(lcd, t, i, cur)\n  local tr = O.tr[t]\n  local r, c = DOT[t]\n  if tr.pat[i] then\n    if cur then c = WHITE elseif tr.mute then c = DARK else c = COL[t] end\n  else\n    c = cur and GREY or DARK\n  end\n  lcd:ldrrf(tr.x[i] - r, tr.y[i] - r, tr.x[i] + r, tr.y[i] + r, r, c)\nend\n\nlocal function pad(t, n) t = tostring(t) return t .. string.rep(\" \", n - #t) end\n\nlocal function texts(lcd)\n  lcd:ldaf(0,0,319,11,BG)\n  lcd:ldaf(0,229,95,239,BG)\n  lcd:ldaf(264,229,319,239,BG)\n  local tr = O.tr[O.sel]\n  local v = {tr.h, tr.s, tr.r, O.nname(O.note(O.sel)), NN[R + 1], Sn[Si]}\n  local name = ({\"HITS\", \"STEPS\", \"ROT\", \"NOTE\", \"ROOT\", \"SCALE\"})[O.par]\n  local left = O.jd and (\"VEL \" .. (ORBIT_VELOCITY or 100)) or (\"T\" .. O.sel .. \" \" .. name .. \" \" .. v[O.par])\n  lcd:ldft(pad(left, 14), 4, 4, 8, O.jd and WHITE or COL[O.sel])\n  local right = NN[R + 1] .. \" \" .. Sn[Si]\n  lcd:ldft(right,312-#right*8,4,8,GREY)\n  lcd:ldft(\"CH \"..(O.channel+1),4,230,8,GREY)\n  local status=O.clock_lost and \"LOST\" or (O.play and (O.last_clock and \"SYNC\" or \"WAIT\") or \"PAUSE\")\n  lcd:ldft(status,312-#status*8,230,8,GREY)\n  lcd:ldrrf(CX - 6, CY - 6, CX + 6, CY + 6, 6, O.play and GREEN or RED)\nend\n\nfunction O.draw(lcd)\n  if not (O.full or O.stepd or O.infod) then return end\n  local now = gmicros()\n  if now - O.last < 40000 then return end   -- rate limit\n  O.last = now\n  if O.full then\n    O.full, O.stepd, O.infod = false, false, true\n    lcd:ldaf(0, 0, 319, 239, BG)\n    for t = 1, 4 do   -- lines first, dots on top\n      local tr, xs, ys = O.tr[t], {}, {}\n      for i = 0, tr.s - 1 do\n        if tr.pat[i] then xs[#xs + 1] = tr.x[i] ys[#ys + 1] = tr.y[i] end\n      end\n      local lc = dim(COL[t], tr.mute and 0.12 or 0.5)\n      if #xs >= 3 then lcd:ldpo(xs, ys, lc) elseif #xs == 2 then lcd:ldl(xs[1], ys[1], xs[2], ys[2], lc) end\n    end\n    for t = 1, 4 do\n      local tr = O.tr[t]\n      local cp = O.ctr >= 0 and O.ctr % tr.s or -1\n      for i = 0, tr.s - 1 do dot(lcd, t, i, i == cp) end\n      tr.drawn=cp>=0 and cp or nil\n    end\n  elseif O.stepd then\n    O.stepd = false\n    for t = 1, 4 do\n      local tr = O.tr[t]\n      local cp = O.ctr % tr.s\n      if tr.drawn and tr.drawn~=cp then dot(lcd,t,tr.drawn,false) end\n      dot(lcd, t, cp, true)\n      tr.drawn=cp\n    end\n  end\n  if O.infod then O.infod = false texts(lcd) end\n  lcd:ldsw()\nend\n\nreturn O\n"
+    }
+  ],
+  "createdAt": "2026-11-20T18:03:28.139Z",
+  "virtualPath": "",
+  "cloudId": "GW88EuyfzS6Rgwd22aJc",
+  "fileName": "New VSN1R.json",
+  "owner": "7KbEwPYqbDMTUjYqaPUiuzx1n8b2"
+}

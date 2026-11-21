@@ -1,0 +1,17 @@
+.DS_Store
+node_modules/
+backups/
+generated_images/
+assets/
+tmp/
+*.log
+__pycache__/
+*.pyc
+docs/*screensaver*.gif
+docs/screensaver-preview.gif
+src/vsn1/saver_cutout_*.lua
+src/vsn1/saver_head.lua
+tools/build_head.py
+tools/build_heads.py
+tools/build_cutouts.py
+tools/build_runner.py

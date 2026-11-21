@@ -1,0 +1,251 @@
+{
+  "id": "8e0bf28d-0b92-410b-b2be-9637a8ec45bd",
+  "modifiedAt": "2026-11-21T18:49:26.064532+00:00",
+  "name": "pfb4-1",
+  "description": "Click here to add description",
+  "type": "PBF4",
+  "version": {
+    "major": "1",
+    "minor": "7",
+    "patch": "7"
+  },
+  "configType": "profile",
+  "configs": [
+    {
+      "controlElementNumber": 0,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] PFB4_1.run(self,0,0)"
+        },
+        {
+          "event": 1,
+          "config": "--[[@cb]] PFB4_1.run(self,0,1)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] PFB4_1.run(self,0,6)"
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 1,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] PFB4_1.run(self,1,0)"
+        },
+        {
+          "event": 1,
+          "config": "--[[@cb]] PFB4_1.run(self,1,1)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] PFB4_1.run(self,1,6)"
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 2,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] PFB4_1.run(self,2,0)"
+        },
+        {
+          "event": 1,
+          "config": "--[[@cb]] PFB4_1.run(self,2,1)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] PFB4_1.run(self,2,6)"
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 3,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] PFB4_1.run(self,3,0)"
+        },
+        {
+          "event": 1,
+          "config": "--[[@cb]] PFB4_1.run(self,3,1)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] PFB4_1.run(self,3,6)"
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 4,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] PFB4_1.run(self,4,0)"
+        },
+        {
+          "event": 1,
+          "config": "--[[@cb]] PFB4_1.run(self,4,1)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] PFB4_1.run(self,4,6)"
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 5,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] PFB4_1.run(self,5,0)"
+        },
+        {
+          "event": 1,
+          "config": "--[[@cb]] PFB4_1.run(self,5,1)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] PFB4_1.run(self,5,6)"
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 6,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] PFB4_1.run(self,6,0)"
+        },
+        {
+          "event": 1,
+          "config": "--[[@cb]] PFB4_1.run(self,6,1)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] PFB4_1.run(self,6,6)"
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 7,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] PFB4_1.run(self,7,0)"
+        },
+        {
+          "event": 1,
+          "config": "--[[@cb]] PFB4_1.run(self,7,1)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] PFB4_1.run(self,7,6)"
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 8,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] PFB4_1.run(self,8,0)"
+        },
+        {
+          "event": 3,
+          "config": "--[[@cb]] PFB4_1.run(self,8,3)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] PFB4_1.run(self,8,6)"
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 9,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] PFB4_1.run(self,9,0)"
+        },
+        {
+          "event": 3,
+          "config": "--[[@cb]] PFB4_1.run(self,9,3)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] PFB4_1.run(self,9,6)"
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 10,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] PFB4_1.run(self,10,0)"
+        },
+        {
+          "event": 3,
+          "config": "--[[@cb]] PFB4_1.run(self,10,3)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] PFB4_1.run(self,10,6)"
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 11,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] PFB4_1.run(self,11,0)"
+        },
+        {
+          "event": 3,
+          "config": "--[[@cb]] PFB4_1.run(self,11,3)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] PFB4_1.run(self,11,6)"
+        }
+      ]
+    },
+    {
+      "controlElementNumber": 255,
+      "events": [
+        {
+          "event": 0,
+          "config": "--[[@cb]] local p=string.format(\"/%02X/pfb4-1\",gpc()) package.loaded[p]=nil PFB4_1=require(p) PFB4_1.run(self,255,0)"
+        },
+        {
+          "event": 4,
+          "config": "--[[@cb]] PFB4_1.run(self,255,4)"
+        },
+        {
+          "event": 6,
+          "config": "--[[@cb]] PFB4_1.run(self,255,6)"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "name": "pfb4-1.lua",
+      "content": "-- PFB4 channels 1-4: original event code moved verbatim into a Lua library.\n-- Existing gestures/modes retained; pots/faders now use MIDI feedback pickup.\nlocal M = {}\nlocal handlers = {}\nlocal pickup\n\n-- Address profile roles so stacked and rearranged modules remain connected.\nlocal function send_po(code)\n    gis(nil,nil,\"if PO16 then \"..code..\" end\")\nend\nlocal function send_peer(code)\n    gis(nil,nil,\"if PFB4_2 then \"..code..\" end\")\nend\n\n-- Fourth channel button: two short taps toggle ch4 CC85, preserving hold-shift.\nlocal function loop_button(self)\n    if self:bst()>0 then\n        if self.loop_down then return end\n        self.loop_down=true\n        self.loop_second=self.loop_wait or false\n        self.loop_wait=false\n        gtp(11)\n        if self.loop_second then\n            local key=3*128+85\n            local current=GRID_CC_VALUES[key] or 0\n            local value=current>=64 and 0 or 127\n            GRID_CC_VALUES[key]=value\n            gms(3,176,85,value)\n            gis(nil,nil,\"if VSN1 and VSN1.cc then VSN1.cc(3,85,\"..value..\") end\")\n        end\n    elseif self.loop_down then\n        self.loop_down=false\n        if not self.loop_second and self:bel()<300 then\n            self.loop_wait=true\n            gtt(11,300)\n        end\n        self.loop_second=false\n    end\nend\n\nhandlers[0] = {}\nhandlers[0][0] = function(self)\n    --[[@cb]] --[[Potmeter Init]]\nend\n\nhandlers[0][1] = function(self)\n    --[[@spc]] self:pmo(7)self:pmi(0)self:pma(127)--[[@sglp]] self:glp(-1,-1)--[[@cb]] local e=self:ind()local cc=75 if ele[e+8]:bst()==127 then cc=77 end gms(e,176,cc,self:pva())self.saved_value=self:pva()r_m_t()\nend\n\nhandlers[0][6] = function(self)\n    --[[@cb]] print(\"tick\")\nend\n\nhandlers[1] = {}\nhandlers[1][0] = function(self)\n    --[[@cb]] --[[Potmeter Init]]\nend\n\nhandlers[1][1] = function(self)\n    --[[@spc]] self:pmo(7)self:pmi(0)self:pma(127)--[[@sglp]] self:glp(-1,-1)--[[@cb]] local e=self:ind()local cc=75 if ele[e+8]:bst()==127 then cc=77 end gms(e,176,cc,self:pva())self.saved_value=self:pva()r_m_t()\nend\n\nhandlers[1][6] = function(self)\n    --[[@cb]] print(\"tick\")\nend\n\nhandlers[2] = {}\nhandlers[2][0] = function(self)\n    --[[@cb]] --[[Potmeter Init]]\nend\n\nhandlers[2][1] = function(self)\n    --[[@spc]] self:pmo(7)self:pmi(0)self:pma(127)--[[@sglp]] self:glp(-1,-1)--[[@cb]] local e=self:ind()local cc=75 if ele[e+8]:bst()==127 then cc=77 end gms(e,176,cc,self:pva())self.saved_value=self:pva()r_m_t()\nend\n\nhandlers[2][6] = function(self)\n    --[[@cb]] print(\"tick\")\nend\n\nhandlers[3] = {}\nhandlers[3][0] = function(self)\n    --[[@cb]] --[[Potmeter Init]]\nend\n\nhandlers[3][1] = function(self)\n    --[[@spc]] self:pmo(7)self:pmi(0)self:pma(127)--[[@sglp]] self:glp(-1,-1)--[[@cb]] local e=self:ind()local cc=75 if ele[e+8]:bst()==127 then cc=77 end gms(e,176,cc,self:pva())self.saved_value=self:pva()r_m_t()\nend\n\nhandlers[3][6] = function(self)\n    --[[@cb]] print(\"tick\")\nend\n\nhandlers[4] = {}\nhandlers[4][0] = function(self)\n    --[[@cb]] --[[Potmeter Init]]\nend\n\nhandlers[4][1] = function(self)\n    --[[@spc]] self:pmo(7)self:pmi(0)self:pma(127)--[[@sglp]] self:glp(-1,-1)--[[@cb]] local e=self:ind()local v=self:pva()local ch=e-4 gms(ch,176,76,v)self.saved_value=v r_m_t()\nend\n\nhandlers[4][6] = function(self)\n    --[[@cb]] print(\"tick\")\nend\n\nhandlers[5] = {}\nhandlers[5][0] = function(self)\n    --[[@cb]] --[[Potmeter Init]]\nend\n\nhandlers[5][1] = function(self)\n    --[[@spc]] self:pmo(7)self:pmi(0)self:pma(127)--[[@cb]] local e=self:ind()local v=self:pva()local ch=e-4 gms(ch,176,76,v)self.saved_value=v r_m_t()--[[@sglp]] self:glp(-1,-1)\nend\n\nhandlers[5][6] = function(self)\n    --[[@cb]] print(\"tick\")\nend\n\nhandlers[6] = {}\nhandlers[6][0] = function(self)\n    --[[@cb]] --[[Potmeter Init]]\nend\n\nhandlers[6][1] = function(self)\n    --[[@spc]] self:pmo(7)self:pmi(0)self:pma(127)--[[@cb]] local e=self:ind()local v=self:pva()local ch=e-4 gms(ch,176,76,v)self.saved_value=v r_m_t()--[[@sglp]] self:glp(-1,-1)\nend\n\nhandlers[6][6] = function(self)\n    --[[@cb]] print(\"tick\")\nend\n\nhandlers[7] = {}\nhandlers[7][0] = function(self)\n    --[[@cb]] --[[Potmeter Init]]\nend\n\nhandlers[7][1] = function(self)\n    --[[@spc]] self:pmo(7)self:pmi(0)self:pma(127)--[[@cb]] local e=self:ind()local v=self:pva()local ch=e-4 gms(ch,176,76,v)self.saved_value=v r_m_t()--[[@sglp]] self:glp(-1,-1)\nend\n\nhandlers[7][6] = function(self)\n    --[[@cb]] print(\"tick\")\nend\n\nhandlers[8] = {}\nhandlers[8][0] = function(self)\n    --[[@cb]] --[[Button Init]]\nend\n\nhandlers[8][3] = function(self)\n    --[[@sbc]] self:bmo(-2)self:bmi(0)self:bma(127)--[[@cb]] local s=self:ind()-7 if self:bst()==127 then if not self.down then self.down=true if self.last_t and self:bel()<300 then local m=s send_peer(\"s_m(mode==\"..m..\" and 0 or \"..m..\")\")self.last_t=nil else self.last_t=self:bel()end send_po(\"P16_shift[\"..s..\"]=true\")end else self.down=false send_po(\"P16_shift[\"..s..\"]=false\")end self.saved_value=self:bva()r_m_t()--[[@sglp]] self:glp(-1,-1)\nend\n\nhandlers[8][6] = function(self)\n    --[[@cb]] self.tap=false\nend\n\nhandlers[9] = {}\nhandlers[9][0] = function(self)\n    --[[@cb]] --[[Button Init]]\nend\n\nhandlers[9][3] = function(self)\n    --[[@sbc]] self:bmo(-2)self:bmi(0)self:bma(127)--[[@cb]] local s=self:ind()-7 if self:bst()==127 then if not self.down then self.down=true if self.last_t and self:bel()<300 then send_peer(\"s_m(mode==2 and 0 or 2)\")send_po(\"Ch2_alt=not Ch2_alt\")self.last_t=nil else self.last_t=self:bel()end send_po(\"P16_shift[2]=true\")end else self.down=false send_po(\"P16_shift[2]=false\")end self.saved_value=self:bva()r_m_t()--[[@sglp]] self:glp(-1,-1)\nend\n\nhandlers[9][6] = function(self)\n    --[[@cb]] print(\"tick\")\nend\n\nhandlers[10] = {}\nhandlers[10][0] = function(self)\n    --[[@cb]] --[[Button Init]]\nend\n\nhandlers[10][3] = function(self)\n    --[[@sbc]] self:bmo(-2)self:bmi(0)self:bma(127)--[[@cb]] local s=self:ind()-7 if self:bst()>0 then send_po(\"P16_shift[\"..s..\"]=true\")else send_po(\"P16_shift[\"..s..\"]=false\")end self.saved_value=self:bva()if self:bst()>0 then e10_hold=true else e10_hold=false end r_m_t()--[[@sglp]] self:glp(-1,-1)\nend\n\nhandlers[10][6] = function(self)\n    --[[@cb]] print(\"tick\")\nend\n\nhandlers[11] = {}\nhandlers[11][0] = function(self)\n    --[[@cb]] --[[Button Init]]\nend\n\nhandlers[11][3] = function(self)\n    loop_button(self)\n    --[[@sbc]] self:bmo(-2)self:bmi(0)self:bma(127)--[[@cb]] local s=self:ind()-7 if self:bst()>0 then send_po(\"P16_shift[\"..s..\"]=true\")else send_po(\"P16_shift[\"..s..\"]=false\")end self.saved_value=self:bva()if self:bst()>0 then e10_hold=true else e10_hold=false end r_m_t()--[[@sglp]] self:glp(-1,-1)\nend\n\nhandlers[11][6] = function(self)\n    self.loop_wait=false\n    --[[@cb]] self.tap=false\nend\n\nhandlers[255] = {}\nhandlers[255][0] = function(self)\n    --[[@cb]] color_step=0 p_s=false t_t=0 e10_hold=false c={{255,0,0},{255,128,0},{255,255,0},{0,255,0},{0,255,255},{0,0,255},{128,0,255},{128,128,255}}function s_c()for i=0,11 do local x=c[i%4+1]glc(i,1,x[1],x[2],x[3])end end function r_m_t()send_po(\"r_s()\")send_peer(\"r_s()\")x_p()end function s_p()p_s=true t_t=0 for i=0,11 do glpfs(i,1,math.floor((i*21.3)%256),1,3)end gtt(12,2500)end function x_p()p_s=false gtp(12)for i=0,11 do glpfs(i,1,0,0,0)end s_c()for i=0,11 do if ele[i].saved_value~=nil then glp(i,1,ele[i].saved_value)end end end function r_s()if p_s then x_p()end gtt(12,600000)end s_c()\nend\n\nhandlers[255][4] = function(self)\n    gis(nil, nil, \"if grid_saver_start then grid_saver_start() end\")\n    grid_saver_start()\nend\n\nhandlers[255][6] = function(self)\n    --[[@cb]] b=b or{}if not p_s then p_s=true b={}for i=0,11 do glpfs(i,1,0,0,0)end end for i=0,11 do if not b[i]then b[i]={on=false,timer=math.random(2,15),col=math.random(1,8),burst=0}end local q=b[i]q.timer=q.timer-1 if q.timer<=0 then q.on=not q.on if q.on then q.timer=math.random(7,15)q.burst=math.random(1,6)==1 and math.random(4,8)or 0 else q.timer=math.random(17,38)q.col=math.random(1,8)q.burst=0 end end if q.on then local x=c[q.col]if q.burst>0 then q.burst=q.burst-1 if q.burst%2==0 then glc(i,1,0,0,0)glp(i,1,0)else glc(i,1,x[1],x[2],x[3])glp(i,1,127)end else glc(i,1,x[1],x[2],x[3])glp(i,1,127)end else glc(i,1,0,0,0)glp(i,1,0)end end gtt(12,100)\nend\n\nlocal function route(index)\n    if index < 4 then\n        local cc, channel = 75, index\n        if ele[index + 8]:bst() == 127 then cc = 77 end\n        return channel, cc\n    end\n    return index - 4, 76\nend\n\nlocal function start_pickup(system)\n    local path = string.format(\"/%02X/pickup\", gpc())\n    package.loaded[path] = nil\n    pickup = require(path).new({count = 8, route = route,\n        send = function(ch, cc, value) gms(ch, 176, cc, value) end,\n        wake = function() if r_s then r_s() end end})\n    pickup.start(system)\n    ele[11].loop_down,ele[11].loop_wait,ele[11].loop_second=false,false,false\n    gtp(11)\n    grid_saver_start = function() p_s = false gtt(12, 100) end\n    -- Remote activity/mode calls must also restore the current destination LEDs.\n    local old_wake = r_s\n    r_s = function(...) old_wake(...) pickup.poll() end\n    grid_wake_local = r_s\n    r_m_t = function() pickup.touch() end\n    if s_m then\n        local old_mode = s_m\n        s_m = function(...) old_mode(...) pickup.poll() end\n    end\nend\n\nfunction M.run(self, element, event)\n    if element == 0 and event == 6 then\n        if pickup then pickup.tick() end\n        return\n    end\n    if element < 8 and event == 1 then\n        self:pmo(7) self:pmi(0) self:pma(127)\n        pickup.move(element, self:pva())\n        r_m_t()\n        pickup.poll()\n        return\n    end\n    local group = handlers[element]\n    local handler = group and group[event]\n    if handler then handler(self) end\n    if element == 255 and event == 0 then start_pickup(self)\n    elseif pickup and not (element == 255 and event == 6) then\n        if event == 3 then pickup.touch() end\n        pickup.poll()\n    end\nend\n\nreturn M\n"
+    },
+    {
+      "name": "pickup.lua",
+      "content": "-- MIDI CC feedback and soft takeover for physical pots/faders.\n-- Cache is shared across bank/shift/mode changes in this module Lua VM.\n-- No feedback is echoed.\nlocal M = {}\nfunction M.new(config)\n    GRID_CC_VALUES = GRID_CC_VALUES or {}\n    GRID_PHYSICAL_VALUES = GRID_PHYSICAL_VALUES or {}\n    local values, physical = GRID_CC_VALUES, GRID_PHYSICAL_VALUES\n    local bindings = {}\n    local wake_cooldown = 0\n    local P = {}\n    local function key(channel, cc) return channel * 128 + cc end\n    local function bind(index)\n        local channel, cc = config.route(index)\n        if channel == nil then bindings[index] = nil return nil end\n        local id = key(channel, cc)\n        local binding = bindings[index]\n        if not binding or binding.key ~= id then\n            binding = {key = id, channel = channel, cc = cc, caught = false, previous = physical[index]}\n            bindings[index] = binding\n        end\n        return binding\n    end\n    local function led(index, binding)\n        local value = values[binding.key]\n        if value ~= nil then\n            ele[index].saved_value = value\n            if not p_s then glp(index, 1, value) end\n        elseif not p_s then\n            -- An unobserved destination has no trustworthy feedback value.\n            glp(index, 1, 0)\n            ele[index].saved_value = nil\n        end\n    end\n    function P.poll()\n        for index = 0, config.count - 1 do\n            local binding = bind(index)\n            if binding then led(index, binding) end\n        end\n    end\n    function P.move(index, value)\n        local binding = bind(index)\n        if not binding then return false end\n        value = math.max(0, math.min(127, math.floor(value)))\n        local target = values[binding.key]\n        local previous = binding.previous\n        physical[index] = value\n        binding.previous = value\n        if target == nil then\n            -- No startup dump / feedback yet: first movement initializes it.\n            binding.caught = true\n        elseif not binding.caught then\n            local reached = math.abs(value - target) <= 1\n            local crossed = previous ~= nil and (previous - target) * (value - target) <= 0\n            binding.caught = reached or crossed\n        end\n        if not binding.caught then led(index, binding) return false end\n        -- Crossing establishes control. Suppress repeated identical CC values.\n        local changed = target ~= value\n        values[binding.key] = value\n        led(index, binding)\n        if changed then config.send(binding.channel, binding.cc, value) end\n        return changed\n    end\n    function P.receive(event)\n        if type(event) ~= \"table\" or event[2] ~= 176 then return end\n        local channel, cc, value = event[1], event[3], event[4]\n        if type(channel) ~= \"number\" or type(cc) ~= \"number\" or type(value) ~= \"number\" then return end\n        if channel < 0 or channel > 15 or cc < 0 or cc > 127 or value < 0 or value > 127 then return end\n        local id = key(channel, cc)\n        value = math.floor(value)\n        if values[id] == value then return end -- Own-value echo must not re-arm pickup.\n        values[id] = value\n        for index = 0, config.count - 1 do\n            local binding = bind(index)\n            if binding and binding.key == id then\n                binding.caught = false\n                binding.previous = physical[index]\n            end\n        end\n        if config.wake then config.wake() end\n        P.poll()\n    end\n    function P.touch()\n        if config.wake then config.wake() end\n        if wake_cooldown <= 0 then\n            -- Receivers restore locally; this handler must never re-broadcast.\n            gis(nil, nil, \"if grid_wake_local then grid_wake_local() end\")\n            wake_cooldown = 200\n        end\n    end\n    function P.start(system)\n        grxm(0, grxm(0) | 6) -- Handle internal Grid and external MIDI; retain USB routing.\n        system.midirx_cb = function(_, header, event) P.receive(event) end\n        P.poll()\n        gtt(0, 40) -- Dedicated pot-0 timer; leave gesture/screensaver timers alone.\n    end\n    function P.tick()\n        wake_cooldown = math.max(0, wake_cooldown - 40)\n        P.poll()\n        gtt(0, 40)\n    end\n    return P\nend\nreturn M\n"
+    }
+  ],
+  "createdAt": "2026-11-20T18:03:51.530Z",
+  "virtualPath": "",
+  "cloudId": "YaIlri1K8zicBDjHhboR",
+  "fileName": "pfb4-1.json",
+  "owner": "7KbEwPYqbDMTUjYqaPUiuzx1n8b2"
+}
