@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">VSN1 page map</title>
+  <desc id="desc">Eight channel pages navigate to Euclidean mode, with Returns immediately before Euclidean. A sample blue and magenta Euclidean lane shows pulse, rest, and playhead.</desc>
+  <rect width="1200" height="700" fill="#071018"/>
+  <text x="54" y="62" fill="#4ba3ff" font-family="Arial, sans-serif" font-size="30" font-weight="700">VSN1 · PAGES AT A GLANCE</text>
+  <text x="54" y="98" fill="#a7b5c0" font-family="Arial, sans-serif" font-size="17">Channel navigation 11 / 12 · utility button toggles Euclidean mode</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="54" y="139" width="240" height="90" rx="12" fill="#12202c" stroke="#ff5555" stroke-width="2"/>
+    <text x="74" y="176" fill="#ff7777" font-size="20" font-weight="700">1 · OVERTONE</text><text x="74" y="204" fill="#d7e1e7" font-size="15">Tides · fixed notes 48–55</text>
+    <rect x="326" y="139" width="240" height="90" rx="12" fill="#12202c" stroke="#ff9d43" stroke-width="2"/>
+    <text x="346" y="176" fill="#ffb86d" font-size="20" font-weight="700">2 · TWINCUSSION</text><text x="346" y="204" fill="#d7e1e7" font-size="15">A/B trigger feedback</text>
+    <rect x="598" y="139" width="240" height="90" rx="12" fill="#12202c" stroke="#ffe84a" stroke-width="2"/>
+    <text x="618" y="176" fill="#fff078" font-size="20" font-weight="700">3 · PLAITS</text><text x="618" y="204" fill="#d7e1e7" font-size="15">Model / timbre / morph</text>
+    <rect x="870" y="139" width="276" height="90" rx="12" fill="#12202c" stroke="#63e36e" stroke-width="2"/>
+    <text x="890" y="176" fill="#8ef19a" font-size="20" font-weight="700">4 · DISTING NT</text><text x="890" y="204" fill="#d7e1e7" font-size="15">Transpose / gain / loop</text>
+    <path d="M294 184h25m247 0h25m247 0h25" stroke="#7d8e99" stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="596" y="263" fill="#8295a2" font-size="14">Next →</text>
+
+    <rect x="54" y="293" width="240" height="90" rx="12" fill="#12202c" stroke="#49e0d2" stroke-width="2"/>
+    <text x="74" y="330" fill="#82fff3" font-size="20" font-weight="700">5 · OP-1</text><text x="74" y="358" fill="#d7e1e7" font-size="15">Hundekraft user slots</text>
+    <rect x="326" y="293" width="240" height="90" rx="12" fill="#12202c" stroke="#568cff" stroke-width="2"/>
+    <text x="346" y="330" fill="#83a8ff" font-size="20" font-weight="700">6 · PROTEUS</text><text x="346" y="358" fill="#d7e1e7" font-size="15">Scale-aware keyboard</text>
+    <rect x="598" y="293" width="240" height="90" rx="12" fill="#12202c" stroke="#b177ff" stroke-width="2"/>
+    <text x="618" y="330" fill="#caa4ff" font-size="20" font-weight="700">7 · MORPHAGENE</text><text x="618" y="358" fill="#d7e1e7" font-size="15">Triggers + parameter edits</text>
+    <rect x="870" y="293" width="276" height="90" rx="12" fill="#12202c" stroke="#72a6c0" stroke-width="2"/>
+    <text x="890" y="330" fill="#9bc7dd" font-size="20" font-weight="700">8 · RETURNS</text><text x="890" y="358" fill="#d7e1e7" font-size="15">PO16 bank 3 monitor</text>
+    <path d="M294 338h25m247 0h25m247 0h25" stroke="#7d8e99" stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="596" y="416" fill="#8295a2" font-size="14">Next from Returns → Euclidean · Previous returns to Returns</text>
+
+    <rect x="54" y="455" width="1092" height="192" rx="14" fill="#0d1821" stroke="#314554" stroke-width="2"/>
+    <text x="78" y="489" fill="#4ba3ff" font-size="20" font-weight="700">EUCLIDEAN · CHANNEL 9 · FH-2 OUTPUTS 21–24</text>
+    <text x="78" y="522" fill="#d7e1e7" font-size="16">Four lanes · blue = pulse · outline = rest · magenta outline = displayed playhead</text>
+    <g transform="translate(80 575)">
+      <rect x="0" y="-14" width="25" height="25" rx="5" fill="#4ba3ff"/><rect x="42" y="-14" width="25" height="25" rx="5" fill="none" stroke="#52636e" stroke-width="2"/>
+      <rect x="84" y="-14" width="25" height="25" rx="5" fill="#4ba3ff"/><rect x="126" y="-14" width="25" height="25" rx="5" fill="none" stroke="#52636e" stroke-width="2"/>
+      <rect x="168" y="-14" width="25" height="25" rx="5" fill="#4ba3ff"/><rect x="210" y="-14" width="25" height="25" rx="5" fill="none" stroke="#52636e" stroke-width="2"/>
+      <rect x="252" y="-14" width="25" height="25" rx="5" fill="#4ba3ff"/><rect x="294" y="-14" width="25" height="25" rx="5" fill="none" stroke="#52636e" stroke-width="2"/>
+      <rect x="336" y="-14" width="25" height="25" rx="5" fill="#4ba3ff"/><rect x="378" y="-14" width="25" height="25" rx="5" fill="none" stroke="#52636e" stroke-width="2"/>
+      <rect x="-4" y="-18" width="33" height="33" rx="8" fill="none" stroke="#ee46be" stroke-width="3"/>
+    </g>
+    <text x="520" y="575" fill="#d7e1e7" font-size="17">5 / 16 = pulses / steps</text>
+    <text x="780" y="575" fill="#a7b5c0" font-size="15">The fraction stays put; the magenta playhead moves.</text>
+  </g>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#7d8e99"/></marker></defs>
+</svg>
