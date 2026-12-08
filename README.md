@@ -1,21 +1,27 @@
 # Grid Modules
 
-Custom profiles for Cooper's Intech Grid rig: two PBF4s, PO16 and VSN1R.
-The VSN1 combines a playable keyboard, Plaits and Disting parameter monitors,
-and a four-track **Orbit Euclidean sequencer driven by incoming MIDI Clock**.
+> **Local startup update:** Manual staged loading passed on VSN1, including after power cycling. `VSN1` now uses automatic staged loading. Preview this updated profile without Store first and confirm `VSN READY`; automatic startup still needs hardware validation. See [startup investigation](docs/vsn1-startup-investigation.md).
 
-[User guide PDF](output/pdf/Grid-Modules-User-Guide.pdf)
+Custom profiles for Cooper's Intech Grid rig: two PBF4s, PO16 and VSN1R.
+The VSN1 combines a playable keyboard, eight channel-specific views, and a
+control/display page for four FH-2 Euclidean trigger patterns.
+
+[Draft VSN1 user guide with illustrations](docs/vsn1-user-guide.md) documents
+every VSN1 page, its pad and encoder behavior, MIDI assignments, and display
+indicators.
 
 ## Physical layout
 
 | Module / profile | X | Y |
 | --- | ---: | ---: |
-| PO16 / `updated po16` | 0 | 0 |
-| VSN1 / `New VSN1R` | 0 | -1 |
-| Middle PBF4 / `pfb4 - 2` | -1 | -1 |
-| Left PBF4 / `pfb4-1` | -2 | -1 |
+| PO16 / `PO16` | 0 | 0 |
+| VSN1 / `VSN1` | -1 | 0 |
+| PBF4-2 / `PFB4-2` | -2 | 0 |
+| PBF4-1 / `PFB4-1` | -3 | 0 |
 
-Profile-guarded immediate sends keep cross-module controls independent of these coordinates.
+Left to right: **PFB4-1 → PFB4-2 → VSN1 → PO16**. USB connects to **PO16**, used as coordinate (0,0). All modules share the same orientation.
+
+Profile-guarded immediate sends keep cross-module controls independent of these coordinates. Existing profile routing and MIDI feedback remain valid with PO16 as the USB entry module.
 
 ## Load the setup
 
@@ -23,68 +29,59 @@ Profile-guarded immediate sends keep cross-module controls independent of these 
 2. On each module, **Clear**, load its matching profile, then **Store**.
 3. Use a recent Grid Editor with the File Manager package enabled; bundled Lua files
    must be loaded along with the event handlers.
-4. On VSN1, the bottom utility/page button switches **keyboard/monitors <-> Orbit**.
+4. On VSN1, the bottom utility/page button switches **keyboard/monitors <-> FH-2 Euclidean**.
 
 ## VSN1 keyboard / monitors
 
 | Control | Action |
 | --- | --- |
 | Pads 0-7 | Play notes in the selected key |
-| 11 / 12 | Previous / next MIDI channel, wrapping 1-8 |
+| 11 / 12 | Previous / next MIDI channel; Euclidean is the slot after Returns |
 | Hold 9 + wheel | Scale |
 | Hold 10 + wheel | Root |
 | Wheel without buttons | Octave |
 
-Scale is right-aligned beside the instrument/channel; root is directly beneath it.
-Channel 3 shows Plaits controls and ADSR. Channel 4 shows Disting ADSR and loop
-state; sample display is intentionally omitted. Both envelope drawings end at
-the right edge and preserve zero-time vertical stages and a flat zero envelope.
+The bottom utility button toggles the Euclidean page from any channel. The eight
+channel pages are Overtone, TwinCussion, Plaits, Disting NT, OP-1, Proteus,
+Morphagene, and Returns. Their complete pad, encoder, display, and MIDI details
+are in the [VSN1 user guide](docs/vsn1-user-guide.md).
 
-## Orbit replaces ball mode
+## FH-2 Euclidean page
 
-Based on the community/recommended **Orbit** profile for VSN1, cloud ID
-`Ql1asJtLjEodc6GA02Ya`. The original Lua is preserved in `references/orbit/`.
-The four concentric colored rings are independent Euclidean tracks, each with
-1-16 steps, hits, rotation and a note chosen from the shared keyboard scale.
+The bottom utility/page button toggles between the keyboard/monitor view and this
+four-lane page. The lanes show patterns 1-4 on FH-2 outputs 21-24. Each pattern
+uses the full row width for its active step count, up to the FH-2 maximum of 32.
+The fixed right-side counter shows **pulses / steps**; the moving magenta outline
+shows the displayed playhead. Pulse steps are blue and rests are outlined.
 
-| Control in Orbit | Action |
+| VSN1 control | Action |
 | --- | --- |
-| Pads 0-3 | Select tracks 1-4 |
-| Hold a pad 0-3, then release | Randomize that track (default hold 700 ms) |
-| Pads 4-7 | Mute/unmute tracks 1-4 |
-| Small button 9 | Edit HITS with the wheel |
-| Small button 10 | Edit STEPS |
-| Small button 11 | Edit ROTATION |
-| Small button 12 | Edit NOTE; press again for ROOT, again for SCALE |
-| Short wheel press/release | Arm/restart or pause local playback |
-| Hold wheel + turn | Velocity; source-clock tempo is not changed |
-| Hold wheel without turning, then release | Randomize all tracks |
-| Bottom utility/page button | Return to keyboard and release all notes |
+| Tap pads 0-3 | Select patterns 1-4 / outputs 21-24 |
+| Hold pad 0-3 + turn encoder | Change that pattern's Pulses |
+| Hold matching pad 4-7 + turn encoder | Change its Steps |
+| Hold both pads in a pair + turn encoder | Change that pattern's Rotation |
 
-Orbit uses the MIDI channel selected before entering the mode. Root, scale and
-octave come from the keyboard settings. Track patterns/mutes survive switching
-between modes until the profile is reloaded or power is cycled; Store does not
-write live Lua edits back into the source profile.
+The page sends MIDI channel 9 CCs. First time the page is opened after profile
+startup, it initializes the four patterns to the values shown in the table and
+sends those values to the FH-2. Later edits update both the local display and FH-2.
+The FH-2 does not return its saved pattern values to Grid, so the page follows
+controller edits rather than reading a pre-existing FH-2 preset.
 
-### MIDI Clock is required
+| Pattern / output | Pulses CC | Steps CC | Rotation CC | Startup values (steps / pulses / rotation) |
+| --- | ---: | ---: | ---: | --- |
+| 1 / 21 | 7 | 71 | 75 | 16 / 5 / 0 |
+| 2 / 22 | 1 | 72 | 76 | 12 / 5 / 2 |
+| 3 / 23 | 2 | 73 | 3 | 8 / 3 / 0 |
+| 4 / 24 | 10 | 74 | 4 | 16 / 7 / 4 |
 
-**No internal clock or free-running fallback is used.** Route clock and transport
-from the Octatrack/DAW through the existing MIDI rig to Grid. MIDI Clock is not
-channel-specific. If using FH-2 USB hosting, confirm that real-time messages
-are forwarded to the Grid USB device as well as ordinary notes/CCs.
-
-- MIDI Clock: 24 pulses/quarter; Orbit advances one sixteenth every six clocks.
-- Start (250): restart all tracks at step 1 on the next Clock.
-- Continue (251): resume from the stopped position.
-- Stop (252): stop immediately and release generated notes.
-- Loss of clock after it has been received: after 750 ms, stop and release notes.
-- No clock after manually arming: wait; do not generate notes from display timers.
-- In keyboard mode, incoming transport is observed without sequencing. Entering
-  Orbit during a running transport joins the next six-clock boundary.
-
-`SYNC`, `WAIT`, `PAUSE`, or `LOST` appears on the Orbit display. Generated notes
-are never accompanied by outgoing MIDI Clock or Start/Stop from this profile.
-RTM reception is enabled across the four loaded profiles during VSN1 setup.
+In the FH-2 Configuration Tool, assign the Euclidean generator outputs to 21-24
+and set the per-pattern Rate to the desired clock subdivision (`Ext` follows
+external clock directly). Set Gate Length to **0** for fixed trigger pulses.
+Leave Off Output unassigned unless you also want triggers on non-pulse steps.
+Create the channel 9 mappings from the table. Route MIDI Clock and
+Start/Continue/Stop to both the FH-2 and VSN1 for a shared transport. The VSN1
+playhead updates from DIN clock, but FH-2 patterns have not yet been confirmed
+to start from DIN transport in this setup; see the [full guide](docs/vsn1-user-guide.md#clock-and-transport).
 
 ## PBF4 and PO16 shortcuts
 
@@ -104,13 +101,30 @@ columns 1-4 on the left PBF4 and 5-8 on the middle PBF4.
 
 After ten minutes without keyboard-mode activity, colored dots blink over black.
 Entry shows a black-only frame; every frame clears the complete background.
-Active Orbit mode and held notes are protected from screensaver activation.
+The screensaver overlays the current view after ten minutes without controller
+activity. Incoming clock keeps the playhead in sync but does not count as user
+activity; using a pad or encoder wakes the display.
 Physical activity wakes the group without wake-message loops.
+
+## Persistent VSN1 logs
+
+While connected to FH-2, VSN1 logs startup checkpoints, caught Lua errors,
+clock/transport events and periodic health snapshots to root files
+`/vsn-debug.log` and `/vsn-debug-previous.log` (8 KB each). After reconnecting
+to the Mac, read/copy both through Grid Editor File Manager before any erase.
+Routine data is batched; the final event of a hard crash/power loss may be
+missing. This is not an ESP32 panic dump. See [logging details](docs/persistent-debug-logs.md).
+
+## Memory
+
+The latest local pass compacts rhythm/MIDI data, shares display geometry and
+collects temporary startup allocations. Desktop native Lua comparisons and the
+remaining hardware checks are in [memory trimming](docs/lua-memory-trimming.md).
 
 ## Settings, development and validation
 
-System -> Setup exposes dot count/brightness, Disting Loop CC, Orbit velocity,
-and randomization hold time. Loop defaults to CC85; Orbit velocity to 100.
+System -> Setup exposes dot count/brightness and the Disting Loop CC. Loop
+defaults to CC85.
 
 ```sh
 npm ci --ignore-scripts
