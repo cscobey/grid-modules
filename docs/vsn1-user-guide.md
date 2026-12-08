@@ -188,12 +188,6 @@ screensaver.
 
 ![Example VSN1 pages and Euclidean lane legend](illustrations/vsn1-page-examples.svg)
 
-## Related setup notes
-
-- [Plaits monitor details and engine estimates](plaits-monitor.md)
-- [Disting monitor and Loop mapping](disting-monitor.md)
-- [Morphagene and channel monitor details](morphagene-monitor.md)
-- [OP-1 Hundekraft MIDI controls](op1-midi-control.md)
-- [FH-2 Euclidean clock diagnostics](orbit-clock-diagnostics.md)
-- [Physical Grid module layout](module-layout.md)
+The [OP-1 Hundekraft MIDI notes](op1-midi-control.md) have extra setup context
+for the OP-1's KEYS channel and User slot commands.
 
