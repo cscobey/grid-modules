@@ -75,13 +75,14 @@ controller edits rather than reading a pre-existing FH-2 preset.
 | 4 / 24 | 10 | 74 | 4 | 16 / 7 / 4 |
 
 In the FH-2 Configuration Tool, assign the Euclidean generator outputs to 21-24
-and set the per-pattern Rate to the desired clock subdivision (`Ext` follows
-external clock directly). Set Gate Length to **0** for fixed trigger pulses.
-Leave Off Output unassigned unless you also want triggers on non-pulse steps.
-Create the channel 9 mappings from the table. Route MIDI Clock and
-Start/Continue/Stop to both the FH-2 and VSN1 for a shared transport. The VSN1
-playhead updates from DIN clock, but FH-2 patterns have not yet been confirmed
-to start from DIN transport in this setup; see the [full guide](docs/vsn1-user-guide.md#clock-and-transport).
+and set each pattern's Rate to **6** for sixteenth-note steps from 24 PPQN MIDI
+Clock. Rate **Ext** advances on every MIDI Clock pulse. Set Gate Length to **0**
+for fixed trigger pulses. Leave Off Output unassigned unless you also want
+triggers on non-pulse steps. Create the channel 9 mappings from the table. Route
+MIDI Clock (F8) and transport (Start/Continue/Stop) to both the FH-2 and VSN1.
+On the FH-2 overview, `DIN` without parentheses means the clock is running;
+parentheses mean clock is arriving but stopped. DIN pattern output in this rig
+remains under investigation; see the [full guide](docs/vsn1-user-guide.md#clock-and-transport).
 
 ## PBF4 and PO16 shortcuts
 
