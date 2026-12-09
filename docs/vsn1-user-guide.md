@@ -162,19 +162,30 @@ page does not read saved pattern values back from the FH-2 preset.
 
 ### Clock and transport
 
-Route MIDI Clock and Start/Continue/Stop to both Grid and the FH-2 if you want
-the display and FH-2 to follow the same transport. The VSN1 illustration advances
-its playhead every six MIDI Clock ticks (a sixteenth-note display from 24 PPQN).
-The FH-2's Euclidean generator has its own per-pattern Rate setting in the
-FH-2 configuration/preset; choose the rate that matches your clock subdivision.
-`Ext` follows external clock directly. This setting is in the FH-2 preset, not
-in the Grid CC mapping.
+MIDI transport and MIDI Clock are separate messages: Start/Continue/Stop set
+transport state, while Clock pulses (F8) provide the timing. Route both to the
+FH-2 and VSN1 if you want them to follow the same transport. The VSN1 illustration
+advances its playhead every six MIDI Clock ticks (a sixteenth-note display from
+24 PPQN).
 
-There is a known unresolved hardware issue: the VSN1 playhead can update from
-incoming DIN clock while the FH-2 patterns remain stopped, even though the FH-2
-shows incoming DIN. Internal FH-2 clock has been observed to play the patterns.
-This guide does not claim the DIN transport-start behavior is fixed. Check the
-FH-2's per-pattern Rate and transport state when diagnosing it.
+Each FH-2 Euclidean pattern has a Rate setting in its preset. Rate **6** means
+sixteenth-note steps when driven by 24 PPQN MIDI Clock. Rate **Ext** (value 0)
+advances a step on every incoming MIDI Clock pulse, which is much faster than
+sixteenths at 24 PPQN. This Rate value is separate from the FH-2's selected
+clock source (`DIN`) and is not set by the Grid CC mapping.
+
+On the FH-2 overview screen, a clock source in parentheses means clock pulses
+are arriving but the clock is stopped (for example, it is waiting for MIDI
+Start). `DIN` without parentheses means the FH-2 considers the DIN clock running.
+
+There is a known unresolved hardware issue: internal FH-2 clock has been
+observed to play the patterns, while DIN clock has not yet been confirmed to
+produce the expected output in this setup. If the FH-2 shows `DIN` without
+parentheses but the assigned outputs remain silent, verify that F8 clock pulses
+continue during playback, the per-pattern Rate is appropriate (try 6 for
+sixteenths), the Euclidean outputs are assigned to 21–24 in the Configuration,
+and the current pattern has at least one pulse. The transport-start behavior in
+this exact rig is still being checked.
 
 ## Screensaver
 
